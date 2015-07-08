@@ -1,8 +1,25 @@
-# Log
+## Tue, July 7, 2015
+Reviewed libcpio. Worked on an example program "loaddata." It took me some time to get it to work correctly, as there might be a bug in libcpio. A first workaround was to replace in file_to_obj.sh
+```
+echo "SECTIONS { ._archive_cpio : { ${SYMBOL} = . ; *(.*) ; ${SYMBOL}_end = . ; } }" \
+        > ${LINK_SCRIPT}
+```
+with
+```
+echo "SECTIONS { ._archive_cpio : ALIGN(0x4) { ${SYMBOL} = . ; *(.*) ; ${SYMBOL}_end = . ; } }" \
+        > ${LINK_SCRIPT}
+```
+Then worked on a real fix in the libcpio code and filed an official github "issue."
+
+Created a second example program "loaddata2" where I tested the LIB_SEL4_MUSLC_SYS_CPIO_FS option.
+This implements a basic read only POSIX mini filesystem ontop a cpio archive. Seems to work fine.
+
+## Mon, July 6, 2015
+Installed QEMU and all required packages on the Linuxlab machines. (Installing software without having root access is always fun.) Started to review libcpio.
 
 ## Sun, July 5, 2015
-Imported the VRAM code I worked on two weaks ago: created ega and graphics apps.
-Graphics app can now map more than one page.
+Imported the VRAM code I worked on two weeks ago: created "ega" and "graphics" apps.
+The latter can now map more than one page.
 
 ## Fr, July 3, 2015
 Got some keyboard code working: created keyboard and keyboard2 apps.
@@ -61,7 +78,7 @@ and added the following at the end of the multboot header
 Later today, I discovered that graphics has apparently been added to the experimental branch of the kernel, so I wasted two days of work. Aargh! Oh well, I learned a lot.
 Also spent some time trying to understand the build system.
 
-## Wed, W1, June 23, 2015
+## Wed, June 23, 2015
 Started to read up on graphics. Main question: (1) how to switch to graphics mode and (2) how to access video RAM. 
 
 (1) Main problem is that the classic BIOS int 10h interrupt is not available once in protected mode. Experimented with a mini, L4 test kernel from LLP class - main idea is to use GRUB and multiboot specification to set graphics mode. In the multiboot header one can ask GRUB to set a graphics mode and to provide info about VBE data. Managed to boot into kernel with graphic mode set to 320x200 pixels and 8 colors. Writing to video RAM at 0xA0000 worked. Starting QEMU with "-vga std" seems to work better.
