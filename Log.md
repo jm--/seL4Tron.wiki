@@ -1,3 +1,7 @@
+## Wed, July 8, 2015
+Reviewed the timer (PIT) code in libplatsupport and the test-driver app. Created test app "timer". 
+
+
 ## Tue, July 7, 2015
 Reviewed libcpio. Worked on an example program "loaddata." It took me some time to get it to work correctly, as there might be a bug in libcpio. A first workaround was to replace in file_to_obj.sh
 ```
