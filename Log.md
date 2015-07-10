@@ -1,3 +1,7 @@
+## Thu, July 9, 2015
+Reviewed libsimple and libsel4vka libraries. Added "threads" test program.
+
+
 ## Wed, July 8, 2015
 Reviewed the timer (PIT) code in libplatsupport and the test-driver app. Created test app "timer". 
 
@@ -14,6 +18,20 @@ echo "SECTIONS { ._archive_cpio : ALIGN(0x4) { ${SYMBOL} = . ; *(.*) ; ${SYMBOL}
         > ${LINK_SCRIPT}
 ```
 Then worked on a real fix in the libcpio code and filed an official github "issue."
+My current fix is to replace in function cpio_parse_header() in libcpio/src/cpio.c
+```
+    *data = (void *)align_up(((unsigned long)archive)
+            + sizeof(struct cpio_header) + filename_length, CPIO_ALIGNMENT);
+
+    *next = (struct cpio_header *)align_up(((unsigned long)*data) + filesize, CPIO_ALIGNMENT);
+```
+with
+```
+     unsigned long data_offset = align_up(sizeof(struct cpio_header) +
+            filename_length, CPIO_ALIGNMENT);
+    *data = (void *) archive + data_offset;
+    *next = (void *) archive + align_up(data_offset + filesize, CPIO_ALIGNMENT);
+```
 
 Created a second example program "loaddata2" where I tested the LIB_SEL4_MUSLC_SYS_CPIO_FS option.
 This implements a basic read only POSIX mini filesystem ontop a cpio archive. Seems to work fine.
