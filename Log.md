@@ -1,3 +1,9 @@
+## Sat, July 11, 2015
+Continued to study VSpaces. Created "ega2" - the test program uses the platsupport library to map the video RAM. 
+
+## Fr, July 10, 2015
+Played with endpoints. Created mini test program "badges." Reviewed library code that deals with VSpaces.
+
 ## Thu, July 9, 2015
 Reviewed libsimple and libsel4vka libraries. Added "threads" test program.
 
