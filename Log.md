@@ -1,3 +1,9 @@
+## Mon, July 12, 2015
+Created "graphics2." The test program uses seL4_IA32_GetBootInfo() to get info about graphics mode and maps the video RAM with the help of the platsupport library. The program is a nice step forward compared to "graphics."
+    
+## Sun, July 12, 2015
+Submitted a PR for the libcpio issue. Looked into Vesa/VBE programming in protected mode. Neither QEMU nor Virtualbox seem to support the VBE3.0 protected mode interface ("PMID" signature). And QEMU does not report the VBE protected mode info via multiboot spec correctly. (It gives me the same value for vbe_mode and vbe_interface_seg.) Virtualbox does report the VBE protected mode interface correctly and I'm able to read the interface table in memory, but the interface only provides access to functions 5, 7, and 9, which is not very exciting. 
+
 ## Sat, July 11, 2015
 Continued to study VSpaces. Created "ega2" - the test program uses the platsupport library to map the video RAM. 
 
