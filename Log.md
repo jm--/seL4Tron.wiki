@@ -1,4 +1,7 @@
 ## Tue, July 14, 2015
+Imported a cleaned-up version of "graphics2." Also, my PR about the libcpio issue has been accepted -  woot!
+
+## Tue, July 14, 2015
 Created the build environment (manifest file, project files) in the repo here. Moved all test programs from the forked sel4test repo to a new repo (seL4Examples). 
  
 ## Mon, July 13, 2015
