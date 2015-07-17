@@ -1,4 +1,9 @@
-## Tue, July 14, 2015
+## Thu, July 16, 2015
+Created test program "multiirq." The program waits for more than one IRQ (keyboard, COM1, and COM2).
+There is one endpoint, and badges are used to identify the input source.
+Added TSC based timer to "timer" test program.
+
+## Wed, July 15, 2015
 Imported a cleaned-up version of "graphics2." Also, my PR about the libcpio issue has been accepted -  woot!
 
 ## Tue, July 14, 2015
