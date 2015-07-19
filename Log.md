@@ -1,3 +1,9 @@
+## Sat, July 18, 2015
+Added a first, basic 2 players game play logic. I never thought about game AI, as it has nothing to do with seL4, but reading about it [here](http://tron.aichallenge.org/index.php) piqued my interest...
+ 
+## Fr, July 17, 2015
+Imported some of the IRQ and keyboard code into the Tron codebase. Worked on basic game init code. 
+
 ## Thu, July 16, 2015
 Created test program "multiirq." The program waits for more than one IRQ (keyboard, COM1, and COM2).
 There is one endpoint, and badges are used to identify the input source.
