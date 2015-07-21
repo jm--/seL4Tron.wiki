@@ -1,3 +1,9 @@
+## Mon, July 20, 2015
+Reviewed my old, undergrad AI book for suitable algorithms. Read about classifier systems. Prepared codebase for single player game.
+
+## Sun, July 19, 2015
+Imported the cpio code from my "loaddata" test program to Tron. Added a load PPM image function.
+
 ## Sat, July 18, 2015
 Added a first, basic 2 players game play logic. I never thought about game AI, as it has nothing to do with seL4, but reading about it [here](http://tron.aichallenge.org/index.php) piqued my interest...
  
