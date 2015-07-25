@@ -1,3 +1,15 @@
+## Fr, July 24, 2015
+Improved keyboard handling (demultiplex input) and graphics (draw lines instead of blocks). Added a simulation mode.
+
+## Thu, July 23, 2015
+Tuned and added new evaluation functions for game AI.
+
+## Wed, July 22, 2015
+Added new evaluation functions for game AI.
+
+## Tue, July 21, 2015
+Added a simple, rule based classifier system. (No learning component.)
+
 ## Mon, July 20, 2015
 Reviewed my old, undergrad AI book for suitable algorithms. Read about classifier systems. Prepared codebase for single player game.
 
