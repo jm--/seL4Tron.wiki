@@ -1,3 +1,9 @@
+## Mon, Aug 3, 2015
+Back on working on Tron. Added start screen and general game logic.
+
+## Sat, July 25, 2015 - Sun, Aug. 2, 2015
+Spent all week working on project seL4D... Lots of fun; lots of good code.
+
 ## Fr, July 24, 2015
 Improved keyboard handling (demultiplex input) and graphics (draw lines instead of blocks). Added a simulation mode.
 
