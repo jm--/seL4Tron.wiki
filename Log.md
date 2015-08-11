@@ -1,3 +1,6 @@
+## Tue, Aug 4, 2015 - Mon, Aug 10, 2015
+Revisited VBE programming. Created a program for setting the processor from protected mode back to real mode. Learned about keyboard (controller) programming.
+
 ## Mon, Aug 3, 2015
 Back on working on Tron. Added start screen and general game logic.
 
