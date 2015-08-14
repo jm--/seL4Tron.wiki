@@ -1,3 +1,14 @@
+## Thu, Aug 13, 2015
+Finalized project pages and readme files. Project deadline is tomorrow 5pm.
+I guess that's it. I call it done, done! It's been an awesome summer term.
+So long, and thanks for all the fish.
+
+## Wed, Aug 12, 2015
+Project presentation went well! Worked on "keyboard3" in sel4Examples.
+
+## Tue, Aug 11, 2015
+Prepared project presentation.
+
 ## Tue, Aug 4, 2015 - Mon, Aug 10, 2015
 Revisited VBE programming. Created a program for setting the processor from protected mode back to real mode. Learned about keyboard (controller) programming.
 
@@ -5,7 +16,7 @@ Revisited VBE programming. Created a program for setting the processor from prot
 Back on working on Tron. Added start screen and general game logic.
 
 ## Sat, July 25, 2015 - Sun, Aug. 2, 2015
-Spent all week working on project seL4D... Lots of fun; lots of good code.
+Spent all week working on project seL4Doom. Lots of fun; lots of good code.
 
 ## Fr, July 24, 2015
 Improved keyboard handling (demultiplex input) and graphics (draw lines instead of blocks). Added a simulation mode.
